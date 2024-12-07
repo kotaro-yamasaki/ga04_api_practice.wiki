@@ -1,7 +1,7 @@
 google cloud platform
 
 >コンソールを開く>プロジェクトを新規作成する
->APIとサービス>ライブラリ>Google Analytics Reporting APIを検索して有効化する
+>APIとサービス>ライブラリ>Google Analytics Data APIを検索して有効化する
 >サービスアカウントを作成する>jsonキーを取得する
 >サービスアカウントのメールアドレスをコピーしておく
 
